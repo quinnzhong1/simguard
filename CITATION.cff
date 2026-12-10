@@ -8,21 +8,27 @@ repository-code: "https://github.com/quinnzhong1/simguard"
 authors:
   - family-names: Zhong
     given-names: Sijia
+    orcid: "https://orcid.org/0009-0002-8418-6879"
     affiliation: "University of Texas at Arlington"
   - family-names: Huang
     given-names: Ying
+    orcid: "https://orcid.org/0009-0008-5626-6971"
     affiliation: "University of Texas at Arlington"
   - family-names: Yin
     given-names: Miao
+    orcid: "https://orcid.org/0000-0002-5554-5417"
     affiliation: "University of Texas at Arlington"
   - family-names: Pan
     given-names: Jen Q.
+    orcid: "https://orcid.org/0000-0003-0767-086X"
     affiliation: "Broad Institute of MIT and Harvard"
   - family-names: Jiao
     given-names: Jing
+    orcid: "https://orcid.org/0000-0003-2666-6452"
     affiliation: "University of Tennessee, Knoxville; Texas Christian University"
   - family-names: Ji
     given-names: Yuede
+    orcid: "https://orcid.org/0000-0002-2419-6592"
     affiliation: "University of Texas at Arlington"
 preferred-citation:
   type: article

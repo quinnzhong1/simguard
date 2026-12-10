@@ -4,15 +4,50 @@
   "description": "Code for SimGuard, a verifier-in-the-loop system that checks each protein structure an LLM agent retrieves from the PDB against the request before molecular dynamics simulation, and returns feedback for a retry when the check fails. Includes the ProtBench benchmark (118 queries with acceptable sets), the experiment scripts, and the analysis scripts that regenerate every table and figure of the paper. The run records are in a separate data record.",
   "license": "MIT",
   "creators": [
-    {"name": "Zhong, Sijia", "affiliation": "University of Texas at Arlington"},
-    {"name": "Huang, Ying", "affiliation": "University of Texas at Arlington"},
-    {"name": "Yin, Miao", "affiliation": "University of Texas at Arlington"},
-    {"name": "Pan, Jen Q.", "affiliation": "Broad Institute of MIT and Harvard"},
-    {"name": "Jiao, Jing", "affiliation": "University of Tennessee, Knoxville; Texas Christian University"},
-    {"name": "Ji, Yuede", "affiliation": "University of Texas at Arlington"}
+    {
+      "name": "Zhong, Sijia",
+      "affiliation": "University of Texas at Arlington",
+      "orcid": "0009-0002-8418-6879"
+    },
+    {
+      "name": "Huang, Ying",
+      "affiliation": "University of Texas at Arlington",
+      "orcid": "0009-0008-5626-6971"
+    },
+    {
+      "name": "Yin, Miao",
+      "affiliation": "University of Texas at Arlington",
+      "orcid": "0000-0002-5554-5417"
+    },
+    {
+      "name": "Pan, Jen Q.",
+      "affiliation": "Broad Institute of MIT and Harvard",
+      "orcid": "0000-0003-0767-086X"
+    },
+    {
+      "name": "Jiao, Jing",
+      "affiliation": "University of Tennessee, Knoxville; Texas Christian University",
+      "orcid": "0000-0003-2666-6452"
+    },
+    {
+      "name": "Ji, Yuede",
+      "affiliation": "University of Texas at Arlington",
+      "orcid": "0000-0002-2419-6592"
+    }
   ],
-  "keywords": ["LLM agents", "molecular dynamics", "protein structure retrieval", "verification", "benchmark", "Protein Data Bank"],
+  "keywords": [
+    "LLM agents",
+    "molecular dynamics",
+    "protein structure retrieval",
+    "verification",
+    "benchmark",
+    "Protein Data Bank"
+  ],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.25063562", "relation": "isSupplementedBy", "resource_type": "dataset"}
+    {
+      "identifier": "10.5281/zenodo.25063562",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
   ]
 }
