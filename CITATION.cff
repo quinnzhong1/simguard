@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or ProtBench, please cite the paper below."
+title: "SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/quinnzhong1/simguard"
+authors:
+  - family-names: Zhong
+    given-names: Sijia
+    affiliation: "University of Texas at Arlington"
+  - family-names: Huang
+    given-names: Ying
+    affiliation: "University of Texas at Arlington"
+  - family-names: Yin
+    given-names: Miao
+    affiliation: "University of Texas at Arlington"
+  - family-names: Pan
+    given-names: Jen Q.
+    affiliation: "Broad Institute of MIT and Harvard"
+  - family-names: Jiao
+    given-names: Jing
+    affiliation: "University of Tennessee, Knoxville; Texas Christian University"
+  - family-names: Ji
+    given-names: Yuede
+    affiliation: "University of Texas at Arlington"
+preferred-citation:
+  type: article
+  title: "SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation"
+  year: 2026
+  notes: "Manuscript under review"
+  authors:
+    - family-names: Zhong
+      given-names: Sijia
+    - family-names: Huang
+      given-names: Ying
+    - family-names: Yin
+      given-names: Miao
+    - family-names: Pan
+      given-names: Jen Q.
+    - family-names: Jiao
+      given-names: Jing
+    - family-names: Ji
+      given-names: Yuede

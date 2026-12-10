@@ -1,0 +1,13 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Sijia Zhong, Ying Huang, Miao Yin, Jen Q. Pan, Jing Jiao, Yuede Ji
+
+ProtBench (protbench/protbench.json, protbench/protbench.csv), the run records, the detection replay
+verdicts and the analysis outputs (results/) are licensed under the Creative Commons Attribution 4.0
+International License. You may share and adapt them for any purpose, provided that you give
+appropriate credit, provide a link to the license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party data: ProtBench is derived from entries of the RCSB Protein Data Bank (CC0 1.0) and from
+UniProt accessions (UniProt, CC BY 4.0).

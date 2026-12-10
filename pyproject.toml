@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simguard"
+version = "1.0.0"
+description = "Self-correcting structure retrieval for agent-driven molecular dynamics simulation"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+folding = ["torch==2.8.0", "fair-esm==2.0.0"]
+construction = ["tavily-python"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "protbench/construction/tests"]

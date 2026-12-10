@@ -1,0 +1,14 @@
+{
+  "name": "NCBD/ACTR motivating example",
+  "version": "1.0",
+  "entries": [
+    {
+      "pb_id": "NCBD",
+      "split": "example",
+      "query": "Can you find the complex structure for NCBD/ACTR?",
+      "seed_pdb_id": "1KBH",
+      "acceptable_pdb_ids": ["1KBH"],
+      "n_acceptable": 1
+    }
+  ]
+}

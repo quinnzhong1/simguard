@@ -1,0 +1,18 @@
+{
+  "title": "SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation (code)",
+  "upload_type": "software",
+  "description": "Code for SimGuard, a verifier-in-the-loop system that checks each protein structure an LLM agent retrieves from the PDB against the request before molecular dynamics simulation, and returns feedback for a retry when the check fails. Includes the ProtBench benchmark (118 queries with acceptable sets), the experiment scripts, and the analysis scripts that regenerate every table and figure of the paper. The run records are in a separate data record.",
+  "license": "MIT",
+  "creators": [
+    {"name": "Zhong, Sijia", "affiliation": "University of Texas at Arlington"},
+    {"name": "Huang, Ying", "affiliation": "University of Texas at Arlington"},
+    {"name": "Yin, Miao", "affiliation": "University of Texas at Arlington"},
+    {"name": "Pan, Jen Q.", "affiliation": "Broad Institute of MIT and Harvard"},
+    {"name": "Jiao, Jing", "affiliation": "University of Tennessee, Knoxville; Texas Christian University"},
+    {"name": "Ji, Yuede", "affiliation": "University of Texas at Arlington"}
+  ],
+  "keywords": ["LLM agents", "molecular dynamics", "protein structure retrieval", "verification", "benchmark", "Protein Data Bank"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25063562", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}
