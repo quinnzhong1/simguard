@@ -1,5 +1,8 @@
 # SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25069595.svg)](https://doi.org/10.5281/zenodo.25069595)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25063562.svg)](https://doi.org/10.5281/zenodo.25063562)
+
 This repository contains the code, benchmark and analysis scripts for the paper
 *SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation*.
 

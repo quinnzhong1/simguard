@@ -3,6 +3,7 @@ message: "If you use this software or ProtBench, please cite the paper below."
 title: "SimGuard: Self-Correcting Structure Retrieval for Agent-Driven Molecular Dynamics Simulation"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25069595
 license: MIT
 repository-code: "https://github.com/quinnzhong1/simguard"
 authors:
